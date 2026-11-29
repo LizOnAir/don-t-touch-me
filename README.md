@@ -1,4 +1,5 @@
 # Don't touch me!
+Try it [here](https://lizonair.itch.io/im-just-a-little-guy)!
 
 A little guy who love to explore. One day, while exploring a nearby cave, he drop into a cave, where consists of many mobs who love to eat humans.
 
@@ -12,5 +13,5 @@ Use W/A/D/S or arrow keys to move.
 
 I drew the asset myself.
 
-Try it [here](https://lizonair.itch.io/im-just-a-little-guy)!
-
+AI used: Gemini
+To debug the animation and the score count, mainly to figure out the error I was facing. (I checked many times before feeding it to AI)
